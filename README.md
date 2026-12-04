@@ -17,16 +17,16 @@ Create tree nodes.
 Main function to implement huffman coding.
 
 ### Step4:
-calculate frequency of occurence.
+Calculate frequency of occurence.
 
 ### Step5:
-print the characters and its huffmancode.
+Print the characters and its huffmancode.
 
  
 ## Program:
 
 ``` Python
-# expt-11-huffman coding
+
 
 # Step 1: Get the input string
 input_string = "HEMAPRIYA P"  # Example input string
